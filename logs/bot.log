@@ -1,0 +1,560 @@
+2025-11-01 14:05:27,359 - __main__ - ERROR - Критическая ошибка: Invalid Schema:
+definitions.schema.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.0.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.1.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.2.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.3.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.4.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.5.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.6.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.7.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.8.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.9.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.10.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.11.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.12.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.13.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.14.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.15.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.16.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.17.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.18.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.19.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.20.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.21.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.22.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.23.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.24.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.25.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.26.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.27.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.28.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.29.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.30.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.31.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.32.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.33.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.34.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.35.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.36.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.37.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.38.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.39.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.40.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.41.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.42.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.43.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.44.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.45.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.46.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.47.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.48.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.49.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.50.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.51.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.52.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.53.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.54.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.55.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.56.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.57.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.58.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.59.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.60.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.61.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.62.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.63.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.64.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.65.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.66.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.67.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.68.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.69.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.70.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.71.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.72.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.73.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.74.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.75.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.76.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.77.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.78.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.79.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.80.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.81.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.82.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.83.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.84.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.85.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.86.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.87.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.88.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.89.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.90.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.91.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+2025-11-01 14:06:34,002 - __main__ - ERROR - Критическая ошибка: Invalid Schema:
+definitions.schema.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.0.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.1.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.2.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.3.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.4.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.5.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.6.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.7.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.8.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.9.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.10.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.11.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.12.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.13.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.14.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.15.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.16.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.17.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.18.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.19.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.20.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.21.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.22.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.23.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.24.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.25.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.26.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.27.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.28.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.29.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.30.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.31.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.32.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.33.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.34.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.35.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.36.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.37.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.38.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.39.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.40.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.41.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.42.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.43.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.44.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.45.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.46.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.47.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.48.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.49.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.50.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.51.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.52.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.53.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.54.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.55.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.56.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.57.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.58.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.59.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.60.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.61.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.62.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.63.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.64.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.65.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.66.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.67.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.68.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.69.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.70.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.71.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.72.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.73.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.74.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.75.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.76.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.77.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.78.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.79.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.80.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.81.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.82.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.83.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.84.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.85.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.86.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.87.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.88.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.89.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.90.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+definitions.definitions.91.model.config.populate_by_name
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
